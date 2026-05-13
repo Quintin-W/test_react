@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light;
+  font-family:
+    "IBM Plex Sans",
+    "Segoe UI",
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  --bg: #f5f0e8;
+  --surface: rgba(255, 250, 242, 0.82);
+  --surface-strong: #fffaf2;
+  --surface-accent: #e7dcc9;
+  --text: #1f1913;
+  --text-muted: #66594d;
+  --line: rgba(64, 43, 26, 0.12);
+  --brand: #1f5c4b;
+  --brand-soft: #dceee8;
+  --highlight: #c56a2d;
+  --highlight-soft: #f7dfcc;
+  --success: #2d6d58;
+  --warning: #915d25;
+  --draft: #855741;
+  --shadow: 0 18px 40px rgba(40, 22, 12, 0.08);
+  --radius-xl: 28px;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --radius-sm: 999px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --max-width: 1200px;
+}
